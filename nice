@@ -1,0 +1,7 @@
+echo "# yeho" >> README.md
+git 初始化
+添加README.md
+git commit -m "first commit"
+git分支-M主分支
+远程添加原点https://github.com/yehowuqy/yeho.git
+git push-u源码
